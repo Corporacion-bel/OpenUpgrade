@@ -141,6 +141,7 @@ _model_renames = [
 ]
 
 _table_renames = [
+    ("payment_method", "bel_payment_method"),
     ("payment_icon", "payment_method"),
     ("payment_icon_payment_provider_rel", "payment_method_payment_provider_rel"),
 ]
